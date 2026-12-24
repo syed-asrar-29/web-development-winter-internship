@@ -167,5 +167,5 @@ This project demonstrates the practical development of a complete static website
 
 ---
 
-Developed by **Syed Asrar C** as part of the Web Development Winter Internship.
+Developed by **Syed Asrar C** as part of the Web Development Winter Internship..
 
