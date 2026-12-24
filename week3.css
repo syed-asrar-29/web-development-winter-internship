@@ -1,0 +1,34 @@
+/* JavaScript controls and dark-mode colour scheme */
+body.dark-mode {
+    --background: #0f172a;
+    --surface: #1e293b;
+    --dark: #f1f5f9;
+    --muted: #cbd5e1;
+    --border: #475569;
+    color-scheme: dark;
+}
+.dark-mode header, .dark-mode footer { background: #020617; }
+.dark-mode input, .dark-mode textarea {
+    background: #0f172a;
+    color: #f1f5f9;
+    border-color: #64748b;
+}
+.dark-mode #skills li { background: #172554; color: #bfdbfe; }
+#themeToggle { width: auto; margin-top: 15px; }
+#emailFeedback { margin: 0 0 16px; font-size: .9rem; font-weight: 500; }
+#emailFeedback:empty { display: none; }
+#emailFeedback.error { color: #b91c1c; }
+#emailFeedback.success { color: #166534; }
+.dark-mode #emailFeedback.error { color: #fca5a5; }
+.dark-mode #emailFeedback.success { color: #86efac; }
+#email[aria-invalid="true"] { border-color: #dc2626; }
+#backToTop {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    width: auto;
+    z-index: 10;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .2);
+}
+#backToTop[hidden] { display: none; }
+footer { padding-bottom: 60px; }
